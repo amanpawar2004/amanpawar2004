@@ -139,17 +139,9 @@ I enjoy building **end-to-end intelligent systems**, from data ingestion and pre
 
 ---
 
-<p align="center">
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanpawar2004&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 ---
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amanpawar2004&theme=algolia" />
-</p>
+
 # 📈 Contribution Graph
 
 <p align="center">
@@ -193,13 +185,9 @@ I enjoy building **end-to-end intelligent systems**, from data ingestion and pre
 
 ✅ AI Engineer
 
-✅ LLM Engineer
-
 ✅ RAG Developer
 
 ✅ Machine Learning Engineer
-
-✅ Data Engineer
 
 ✅ Data Analyst
 
