@@ -113,17 +113,21 @@ I enjoy building **end-to-end intelligent systems**, from data ingestion and pre
 
 # 🚀 Featured Projects
 
-| Project                              | Description                                             |
-| ------------------------------------ | ------------------------------------------------------- |
-| 🤖 HR RAG Chatbot                    | AI-powered chatbot using Retrieval-Augmented Generation |
-| 🚖 Uber Real-Time Analytics Platform | Kafka + Apache Flink + Streamlit Real-Time Analytics    |
-| 🚗 Car Price Prediction              | Machine Learning prediction application                 |
-| 📊 Customer Behavior Analysis        | SQL + Python + Power BI Analytics                       |
-| 📈 Employee Promotion Prediction     | HR Machine Learning Prediction                          |
-| 🏥 Hospital Emergency Dashboard      | Interactive Power BI Dashboard                          |
-| 🏭 Manufacturing Dashboard           | Business Intelligence Dashboard                         |
-| 🛒 Zepto Sales SQL Analysis          | Business Analytics using SQL                            |
-| 😊 Face Detection                    | Computer Vision using OpenCV                            |
+## 🚀 Other Projects
+
+| Project                                         | Description                                                                                                                 |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| 🍽️ Shree Mauli Restaurant Website + AI Chatbot | Modern restaurant website with an AI-powered customer assistant, interactive menu, gallery, testimonials, and responsive UI |
+| 🤖 HR RAG Chatbot                               | AI-powered chatbot using Retrieval-Augmented Generation                                                                     |
+| 🚖 Uber Real-Time Analytics Platform            | Kafka + Apache Flink + Streamlit Real-Time Analytics                                                                        |
+| 🚗 Car Price Prediction                         | Machine Learning prediction application                                                                                     |
+| 📊 Customer Behavior Analysis                   | SQL + Python + Power BI Analytics                                                                                           |
+| 📈 Employee Promotion Prediction                | HR Machine Learning Prediction                                                                                              |
+| 🏥 Hospital Emergency Dashboard                 | Interactive Power BI Dashboard                                                                                              |
+| 🏭 Manufacturing Dashboard                      | Business Intelligence Dashboard                                                                                             |
+| 🛒 Zepto Sales SQL Analysis                     | Business Analytics using SQL                                                                                                |
+| 😊 Face Detection                               | Computer Vision using OpenCV                                                                                                |
+
 
 ---
 
